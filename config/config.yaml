@@ -1,0 +1,35 @@
+datasets:
+  GSE6613:  GPL96
+  GSE7621:  GPL570
+  GSE20141: GPL570
+
+data_dir: "data/raw"
+results_dir: "results"
+figures_dir: "figures"
+
+deg:
+  pval_thresh:   0.05
+  log2fc_thresh: 0.585   # log2(1.5)
+
+sex_genes:
+  - RPS4Y1
+  - DDX3Y
+  - KDM5D
+  - XIST
+  - TXLNGY
+
+unannotated_prefixes:
+  - "RP11-"
+  - "RP5-"
+  - "LOC"
+  - "AC0"
+
+ml:
+  n_splits:      5
+  random_state:  42
+  svm:
+    kernel: linear
+    C:      0.1
+  mlp:
+    hidden_layer_sizes: [64, 32]
+    max_iter:           500

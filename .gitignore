@@ -1,0 +1,9 @@
+data/
+results/
+figures/
+.snakemake/
+__pycache__/
+*.pyc
+*.ipynb_checkpoints
+*.egg-info/
+.DS_Store
